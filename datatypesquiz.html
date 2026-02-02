@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Types Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="datatypequizpage">
+    <h2 class="quizquestion">What data type is the number 23 ?</h2>
+   
+
+    <div class="datatypequizcontainer">
+    <form>
+    <p>
+        <label class="quizoption">
+            <input type="radio" name="datatype" value="float">
+            float
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype" value="int">
+            int
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype" value="bool">
+            bool
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype" value="double">
+            double
+        </label>
+
+        
+    </p>
+
+   
+    
+
+    <button class="quizsubmitbutton" type="button" onclick="checkAnswer()">Submit</button>
+    </div>
+    </form>
+    
+    <p class="quizresult" id="result"></p>
+
+    <script>
+        function checkAnswer() {
+            const resultEl = document.getElementById("result");
+            const selected = document.querySelector('input[name="datatype"]:checked');
+
+            resultEl.classList.remove("correct", "wrong", "info");
+
+            if(!selected) {
+                resultEl.textContent = "Please select an option.";
+                resultEl.classList.add("info");
+                return;
+            }
+
+            if (selected.value === "int") {
+                resultEl.textContent = "Correct✅";
+                resultEl.classList.add("correct");
+            } else {
+                resultEl.textContent="Try again❌ Hint: 23 is a whole number.";
+                resultEl.classList.add("wrong");
+            }
+        }
+    </script>
+
+
+    <h2 class="quizquestion">What data type is the number 2.0 ?</h2>
+
+
+    <div class="datatypequizcontainer">
+    <form>
+    <p>
+        <label class="quizoption">
+            <input type="radio" name="datatype2" value="int">
+            int
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype2" value="string">
+            string
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype2" value="float">
+            float
+        </label>
+
+        <label class="quizoption">
+            <input type="radio" name="datatype2" value="float / double">
+            float / double
+        </label>
+
+        
+    </p>
+
+   
+    
+
+    <button class="quizsubmitbutton" type="button" onclick="checkAnswer1()">Submit</button>
+    </div>
+    </form>
+    
+    <p class="quizresult" id="result2"></p>
+
+    <script>
+        function checkAnswer1() {
+            const resultEl = document.getElementById("result2");
+            const selected = document.querySelector('input[name="datatype2"]:checked');
+
+            resultEl.classList.remove("correct", "wrong", "info");
+
+            if(!selected) {
+                resultEl.textContent = "Please select an option.";
+                resultEl.classList.add("info");
+                return;
+            }
+
+            if (selected.value === "float / double") {
+                resultEl.textContent = "Correct✅";
+                resultEl.classList.add("correct");
+            } else {
+                resultEl.textContent="Try again❌";
+                resultEl.classList.add("wrong");
+            }
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
